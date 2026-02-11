@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\controllers\\headcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\headcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\models\\reportsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\reportsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\models\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\models\\transactionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\transactionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\models\\head.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\models\\head.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|c:\\users\\asus\\source\\repos\\expensetracker\\expensetracker\\expensetracker.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CEF96206-638F-D42C-EC66-B3D63A12BF07}|ExpenseTracker\\ExpenseTracker.csproj|solutionrelative:expensetracker\\expensetracker.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportSummary.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\ReportSummary.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\ReportSummary.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\ReportSummary.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\ReportSummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:39:43.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "View.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\View.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\View.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\View.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\View.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T06:21:05.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:16:27.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\Transaction.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:13:21.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Head.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\Head.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\Head.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\Head.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\Head.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:12:56.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HeadControllers.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Controllers\\HeadControllers.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Controllers\\HeadControllers.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Controllers\\HeadControllers.cs",
+              "RelativeToolTip": "ExpenseTracker\\Controllers\\HeadControllers.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAUwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:15:36.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionView.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\TransactionView.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Models\\TransactionView.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Models\\TransactionView.cs",
+              "RelativeToolTip": "ExpenseTracker\\Models\\TransactionView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T10:53:51.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Data\\DapperContext.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Data\\DapperContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Data\\DapperContext.cs",
+              "RelativeToolTip": "ExpenseTracker\\Data\\DapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:19:56.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\appsettings.json",
+              "RelativeDocumentMoniker": "ExpenseTracker\\appsettings.json",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\appsettings.json",
+              "RelativeToolTip": "ExpenseTracker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-03T08:55:10.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Program.cs",
+              "RelativeDocumentMoniker": "ExpenseTracker\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\Program.cs",
+              "RelativeToolTip": "ExpenseTracker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T10:11:59.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ExpenseTracker\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\appsettings.Development.json",
+              "RelativeToolTip": "ExpenseTracker\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T09:55:20.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExpenseTracker.http",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\ExpenseTracker.http",
+              "RelativeDocumentMoniker": "ExpenseTracker\\ExpenseTracker.http",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\ExpenseTracker\\ExpenseTracker\\ExpenseTracker.http",
+              "RelativeToolTip": "ExpenseTracker\\ExpenseTracker.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-08T09:56:04.652Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
